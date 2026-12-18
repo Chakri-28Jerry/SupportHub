@@ -303,3 +303,53 @@ Application screenshots can be stored in a folder named `screenshots` in the pro
 | `dashboard.png` | Main user dashboard |
 | `login.png` | Login page |
 | `register.png
+
+
+## 9. AI Development Experience – Code0
+
+Code0 was used as an AI-assisted development tool during the development of SupportHub.
+
+It helped with planning the application structure, understanding implementation requirements, and supporting development activities.
+
+AI assistance was used as a development aid, while project configuration, command execution, and application behaviour were checked during development.
+
+Specific Code0 Development Activities
+
+## Activity 1: Project Architecture and Planning
+
+What Code0 helped with:
+
+Planning the SupportHub application architecture.
+
+Identifying frontend and backend components.
+
+Planning database schemas and API endpoints.
+
+Understanding the authentication flow.
+
+Independent Verification:
+
+The proposed architecture was reviewed against the actual project structure and requirements.
+
+## Outcome:
+
+Developed a clearer understanding of the application's architecture and implementation approach.
+
+## Activity 2: Project Setup and Git Initialization
+
+What Code0 helped with:
+
+Assisting with initial project setup.
+
+Working with Git initialization.
+
+Preparing the development environment.
+
+Independent Verification:
+
+The repository structure and Git status were checked through the terminal.
+
+## Outcome:
+
+The development environment and repository setup process were established.
+
